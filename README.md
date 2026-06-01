@@ -29,3 +29,5 @@ The system supports basic CRUD operations (Create, Read, Delete, Search) using f
 
 ## 📂 How It Works
 The program stores all contacts in a text file in this format:
+
+Name|Email|Phone
